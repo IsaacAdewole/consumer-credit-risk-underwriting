@@ -2,15 +2,19 @@
 
 **Isaac Adewole** · Excel and JavaScript · 500 synthetic applications · USD
 
+**[Launch the Interactive Loan Decision Simulator](https://isaacadewole.github.io/consumer-credit-risk-underwriting/)**
+
 A borrower could afford the payments on a $36,000 loan, yet the model declined her request. She had asked for $6,000 more than the policy allowed. **How many other applicants could qualify for a smaller loan under the same rules?**
 
 I built an Excel underwriting model to explain each decision and test smaller offers. Across 500 applications, the model approved 73 additional requests, raising the simulated automatic approval rate from **12.4% to 27.0%**. Whether borrowers would accept those offers remains an open question.
 
-[One-page case study](reports/Isaac_Adewole_One_Page_Case_Study.pdf) · [Full case study](reports/Isaac_Adewole_Credit_Risk_Case_Study.pdf) · [Dashboard](reports/Isaac_Adewole_Executive_Credit_Risk_Dashboard.pdf) · [Excel workbook](model/Credit_Risk_v1.2.xlsx) · [Simulator file](index.html)
+[One-page case study](reports/Isaac_Adewole_One_Page_Case_Study.pdf) · [Full case study](reports/Isaac_Adewole_Credit_Risk_Case_Study.pdf) · [Dashboard](reports/Isaac_Adewole_Executive_Credit_Risk_Dashboard.pdf) · [Excel workbook](model/Credit_Risk_v1.2.xlsx) ·
 
 ## Try a decision
 
-Download [index.html](index.html) and open the saved file in a browser. The simulator runs locally with no installation. Use sample figures and leave out personal information.
+Explore the underwriting model directly in your browser. Start with a sample applicant or enter your own hypothetical figures to see how income, existing debt, credit score and loan size influence lending decisions.
+
+For offline use, download [index.html](index.html) and open it in a browser. No installation is required.
 
 - **Maya (A233)** starts with the $36,000 request. Select **Try this amount** to see why $30,000 qualifies at the same rate and term.
 - **A002** qualifies for a smaller payment but still needs manual review. Expand **View the individual checks** to see why.
